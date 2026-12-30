@@ -235,7 +235,7 @@ main{
 @layer components {
   /*Skill Tab Properties*/
   .skill-tab {
-    @apply border-[1px] border-[#808080] bg-[#202020]/50 rounded-[20px] w-full h-full p-[20px] flex flex-col gap-4 transition-all duration-[0.25s];
+    @apply border-[1px] border-[aqua]/40 bg-[#091A2B] rounded-[20px] w-full h-full p-[20px] flex flex-col gap-4 transition-all duration-[0.25s];
   }
 
   .skill-tab h3{
@@ -262,7 +262,7 @@ main{
   }
 
   .project-tab{
-    @apply p-[12px] border-[1px] border-[#00FFFF]/40 rounded-[10px] ease-in w-full h-fit shrink-0 bg-[#091A2B];
+    @apply p-[12px] border-[1px] border-[#00FFFF]/40 rounded-[10px] ease-in w-full h-fit shrink-0 bg-[#091A2B] mb-3;
   }
 
   .project-tab:hover{
