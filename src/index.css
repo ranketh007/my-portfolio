@@ -315,4 +315,5 @@ main{
   .seperator{display: none;}
   .project-row{flex: 1; flex-direction: column;}
   .project-img{align-self: center;}
+  .contrib-desc{width: fit-content;}
 }
