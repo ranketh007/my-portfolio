@@ -22,6 +22,7 @@ function App() {
     <About />
     <Skills />
     <Projects/>
+    <Edu/>
     </main>
     
     <Footer />
