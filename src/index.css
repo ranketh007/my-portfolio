@@ -278,7 +278,7 @@ main{
   }
 
   .project-title{
-    @apply text-[#FFFFFF] font-bold text-[20px];
+    @apply text-[#FFFFFF] font-bold text-[clamp(14px,2vw,20px)];
   }
 
   .contrib-title{
@@ -298,7 +298,7 @@ main{
   }
 
   .project-tab li{
-    @apply list-none text-white text-[clamp(8px,2vw,10px)] p-[5px] mr-2 mt-2 gap-2 border-white/20 border-[0.1px] rounded-[15px] w-fit flex flex-row font-light font-[Poppins];
+    @apply list-none text-white text-[clamp(8px,2vw,10px)] p-[5px] mr-2 mt-2 gap-2 border-white/20 border-[0.1px] rounded-[15px] w-fit flex flex-wrap font-light font-[Poppins];
   }
 
 
