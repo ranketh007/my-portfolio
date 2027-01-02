@@ -54,6 +54,34 @@ function Projects(){
                     <div className='project-row'>
                         <img className="project-img shrink-0" src={projectPh} alt="Project Profile" />
                         <div className='flex-1 min-w-0'>
+                        <h3 className='project-title'>EventPass Application</h3>
+                        <p className='project-summary'>A fullstack application developed with a functioning backend and mobile frontend.</p>
+                        <ul>
+                            <li><FaReact className='text-[clamp(8px,2vw,12px)] text-[Aqua]'/> React.js</li>
+                            <li><FaHtml5 className='text-[clamp(8px,2vw,12px)] text-[Aqua]'/> HTML 5</li>
+                            <li><FaCss3 className='text-[clamp(8px,2vw,12px)] text-[Aqua]'/> CSS</li>
+                            <li><RiTailwindCssFill className='text-[clamp(8px,2vw,12px)] text-[Aqua]'/> TailWind CSS</li>
+                        </ul>
+                        </div>
+
+                        <img src={neonLine} alt="Description Line" className='h-[120px] shrink-0 object-cover w-[12px] seperator' />
+
+                        <div className='w-[260px] shrink-0'>
+                        <div className='flex flex-row items-center gap-2'>
+                            <HiUserGroup className='text-[clamp(12px,2vw,18px)] text-[Aqua]' />
+                            <h3 className='contrib-title !mt-0'>Contribution</h3>
+                        </div>
+                        <p className='contrib-desc'>
+                            Created all the sections of the portfolio, covering information from inquiring contacts to skills, education and tech-stack.
+                        </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div className='project-tab !flex-none'>
+                    <div className='project-row'>
+                        <img className="project-img shrink-0" src={projectPh} alt="Project Profile" />
+                        <div className='flex-1 min-w-0'>
                         <h3 className='project-title'>Personal Portfolio</h3>
                         <p className='project-summary'>A showcase of my work, from academic projects to personal builds.</p>
                         <ul>
