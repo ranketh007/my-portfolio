@@ -266,7 +266,7 @@ main{
   }
 
   .project-tab:hover{
-    @apply border-[#A1A1AA]/40 ease-out;
+    @apply border-[#A1A1AA]/40 ease-out cursor-pointer;
   }
 
   .project-row{
