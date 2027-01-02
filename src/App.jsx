@@ -5,7 +5,7 @@ import About from "./About";
 import Skills from "./Skills";
 import Edu from "./Education";
 import Projects from "./Projects";
-
+import Contact from "./Contact";
 
 function App() {
   useEffect(() => {
@@ -22,7 +22,8 @@ function App() {
     <About />
     <Skills />
     <Projects/>
-    <Edu/>
+    <Edu />
+    <Contact />
     </main>
     
     <Footer />
