@@ -1,6 +1,8 @@
 import {motion} from 'framer-motion'
 import projectPh from './assets/projectPh.png';
 import neonLine from './assets/neonLine.png';
+import portfolio from './assets/portfolio.png';
+import routeguard from './assets/routeguard.png';
 import { FaReact } from "react-icons/fa";
 import { FaHtml5 } from "react-icons/fa";
 import { FaCss3 } from "react-icons/fa";
@@ -26,7 +28,7 @@ function Projects(){
                 <a href="https://github.com/RouteGuard-Org/routeguard-app" target='_blank'>
                 <div className='project-tab !flex-none'>
                     <div className='project-row'>
-                        <img className="project-img shrink-0" src={projectPh} alt="Project Profile" />
+                        <img className="project-img shrink-0" src={routeguard} alt="RouteGuard Application" />
                         <div className='flex-1 min-w-0'>
                         <h3 className='project-title'>RouteGuard.lk</h3>
                         <p className='project-summary'>Agile Team Project developed with a group of 5 members.</p>
@@ -57,7 +59,7 @@ function Projects(){
                 <div className='project-tab !flex-none'>
                     
                     <div className='project-row'>
-                        <img className="project-img shrink-0" src={projectPh} alt="Project Profile" />
+                        <img className="project-img shrink-0" src={projectPh} alt="EventPass Application" />
                         <div className='flex-1 min-w-0'>
                         <h3 className='project-title'>EventPass Application</h3>
                         <p className='project-summary'>A full-stack application developed with a functioning backend and mobile frontend.</p>
@@ -84,7 +86,7 @@ function Projects(){
                 <a href="https://github.com/ranketh007/my-portfolio" target='_blank'>
                 <div className='project-tab !flex-none'>
                     <div className='project-row'>
-                        <img className="project-img shrink-0" src={projectPh} alt="Project Profile" />
+                        <img className="project-img shrink-0" src={portfolio} alt="Portfolio Snapshot" />
                         <div className='flex-1 min-w-0'>
                         <h3 className='project-title'>Personal Portfolio</h3>
                         <p className='project-summary'>A showcase of my work, from academic projects to personal builds.</p>
