@@ -313,5 +313,6 @@ main{
   }
   .nav-links{display: none;}
   .seperator{display: none;}
-
+  .project-row{flex: 1; flex-direction: column;}
+  .project-img{align-self: center;}
 }
