@@ -69,7 +69,7 @@ function Projects(){
                         <div className='w-[260px] shrink-0'>
                         <div className='flex flex-row items-center gap-2'>
                             <HiUserGroup className='text-[clamp(12px,2vw,18px)] text-[Aqua]' />
-                            <h3 className='contrib-title !mt-0'>My Contribution</h3>
+                            <h3 className='contrib-title !mt-0'>Contribution</h3>
                         </div>
                         <p className='contrib-desc'>
                             Created all the sections of the portfolio, covering information from inquiring contacts to skills, education and tech-stack.
