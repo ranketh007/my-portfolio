@@ -22,7 +22,10 @@ function Projects(){
             <div id='projects' className="card !flex-col !gap-2">
                 <h2 className='card-head'>PROJECTS</h2>
                 <p className='card-para mb-6'>A showcase of my work, from academic projects to personal builds.</p>
+
+                
                 <div className='project-tab !flex-none'>
+                    <a href="https://github.com/RouteGuard-Org/routeguard-app" target='_blank'>
                     <div className='project-row'>
                         <img className="project-img shrink-0" src={projectPh} alt="Project Profile" />
                         <div className='flex-1 min-w-0'>
@@ -47,7 +50,9 @@ function Projects(){
                         </p>
                         </div>
                     </div>
+                    </a>
                 </div>
+                
 
 
                 <div className='project-tab !flex-none'>
