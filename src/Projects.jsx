@@ -81,6 +81,7 @@ function Projects(){
                     </div>
                 </div>
 
+                <a href="https://github.com/ranketh007/my-portfolio" target='_blank'>
                 <div className='project-tab !flex-none'>
                     <div className='project-row'>
                         <img className="project-img shrink-0" src={projectPh} alt="Project Profile" />
@@ -108,6 +109,7 @@ function Projects(){
                         </div>
                     </div>
                 </div>
+                </a>
 
             </div>  
 
