@@ -35,7 +35,7 @@ function Projects(){
                         </ul>
                         </div>
 
-                        <img src={neonLine} alt="Description Line" className='h-[120px] shrink-0 object-cover w-[12px]' />
+                        <img src={neonLine} alt="Description Line" className='h-[120px] shrink-0 object-cover w-[12px] seperator' />
 
                         <div className='w-[260px] shrink-0'>
                         <div className='flex flex-row items-center gap-2'>
@@ -64,7 +64,7 @@ function Projects(){
                         </ul>
                         </div>
 
-                        <img src={neonLine} alt="Description Line" className='h-[120px] shrink-0 object-cover w-[12px]' />
+                        <img src={neonLine} alt="Description Line" className='h-[120px] shrink-0 object-cover w-[12px] seperator' />
 
                         <div className='w-[260px] shrink-0'>
                         <div className='flex flex-row items-center gap-2'>
